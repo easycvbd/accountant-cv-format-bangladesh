@@ -1,58 +1,38 @@
-# 🧮 Accountant CV Format Bangladesh | অ্যাকাউন্ট্যান্ট সিভি ফরম্যাট
+# Accountant CV Format Bangladesh — অ্যাকাউন্ট্যান্ট সিভি ফরম্যাট
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-CV%20Format-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+অ্যাকাউন্ট্যান্ট বা অ্যাকাউন্টস অফিসার পদের CV-তে শুধু ডিগ্রি নয়, **Tally, MS Excel, voucher entry, bank reconciliation ও VAT/TAX**-এর বাস্তব কাজের প্রমাণই নিয়োগকর্তাকে আকৃষ্ট করে। এই গাইডে বাংলাদেশের প্রেক্ষাপটে accountant CV-র সঠিক কাঠামো, নমুনা summary ও দক্ষতা সাজানোর কৌশল দেওয়া হলো।
 
-**Accountant CV Format Bangladesh** by **Easy CV BD** helps accountant and accounts officer job seekers make a professional CV with format guidance, sample summary lines, and tips in Bangla and English.
+👉 **[বিস্তারিত CV format গাইড পড়ুন](https://easycvbd.com/blog.php)** · [CV তৈরি করুন](https://easycvbd.com/resume)
 
-**অ্যাকাউন্ট্যান্ট সিভি ফরম্যাট** — **Easy CV BD**-এর এই গাইড অ্যাকাউন্ট্যান্ট ও অ্যাকাউন্টস অফিসার চাকরিপ্রার্থীদের পেশাদার CV তৈরিতে ফরম্যাট নির্দেশনা, নমুনা সামারি লাইন ও টিপস বাংলা ও ইংরেজিতে দেয়।
+## CV-তে যা যা থাকবে
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code or full blog article.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড/পুরো ব্লগ আর্টিকেল নেই।
+- **Personal information ও contact** — নাম, মোবাইল, ইমেইল ও ঠিকানা
+- **Career objective** — হিসাবের কাজের জন্য নির্দিষ্ট ও পেশাদার লক্ষ্য
+- **Work experience** — voucher, ledger, bank reconciliation, VAT/TAX ও audit support-এর অভিজ্ঞতা দায়িত্বসহ
+- **Skills** — Tally, QuickBooks, MS Excel ও অন্যান্য accounting software, দক্ষতার মাত্রাসহ
+- **Education** — BBA/MBA in Accounting, থাকলে CA-CC বা সংশ্লিষ্ট প্রশিক্ষণ
 
-## 🔗 Links / লিংক
+## নমুনা summary
 
-| Page | Link |
-|---|---|
-| 🧮 Live CV Format Guides Blog (find the Accountant CV Format post) | https://easycvbd.com/blog.php |
-| 📝 Make Your CV Free | https://easycvbd.com/resume |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+> Detail-oriented accountant skilled in Tally, MS Excel, voucher entry, bank reconciliation, and VAT/TAX support.
 
-## 📋 CV Sections / সিভির অংশ
+নিজের অভিজ্ঞতার বছর ও কাজের ধরন অনুযায়ী এই বাক্যটি মানিয়ে নিন; সংখ্যা থাকলে যোগ করুন, যেমন মাসে কতটি voucher বা কোন সফটওয়্যারে কতদিনের কাজ।
 
-| English | বাংলা |
-|---|---|
-| Personal information and contact | ব্যক্তিগত তথ্য ও যোগাযোগ |
-| Career objective for accounts work | হিসাবের কাজের জন্য ক্যারিয়ার উদ্দেশ্য |
-| Work experience: voucher, ledger, bank reconciliation, VAT/TAX | কাজের অভিজ্ঞতা: ভাউচার, লেজার, ব্যাংক রিকনসিলিয়েশন, VAT/TAX |
-| Skills: Tally, QuickBooks, MS Excel, accounting software | দক্ষতা: Tally, QuickBooks, MS Excel, অ্যাকাউন্টিং সফটওয়্যার |
-| Education: BBA/MBA in Accounting, CA-CC if any | শিক্ষা: অ্যাকাউন্টিংয়ে BBA/MBA, থাকলে CA-CC |
+## ভালো accountant CV-র টিপস
 
-## ✍️ Sample Summary / নমুনা সামারি
+- Accounting software-এর নামের পাশে নিজের দক্ষতার মাত্রা লিখুন
+- VAT, TAX ও audit support-এর অভিজ্ঞতা আলাদাভাবে উল্লেখ করুন
+- নির্ভুলতা ও সততার মতো গুণ কাজের উদাহরণ দিয়ে তুলে ধরুন
+- প্রতিটি চাকরির জন্য বিজ্ঞপ্তির keyword অনুযায়ী skills সাজান
 
-| English | বাংলা |
-|---|---|
-| Detail-oriented accountant skilled in Tally, MS Excel, voucher entry, bank reconciliation, and VAT/TAX support. | Tally, MS Excel, ভাউচার এন্ট্রি, ব্যাংক রিকনসিলিয়েশন ও VAT/TAX সাপোর্টে দক্ষ মনোযোগী অ্যাকাউন্ট্যান্ট। |
+## সাধারণ প্রশ্ন
 
-## 💡 CV Tips / সিভি টিপস
+**Fresher accountant-এর CV কেমন হবে?**
+শিক্ষা, software দক্ষতা ও internship/training সামনে রাখুন; অভিজ্ঞতা কম হলেও হিসাবের মৌলিক জ্ঞান স্পষ্ট করুন।
 
-| English | বাংলা |
-|---|---|
-| List accounting software with skill level. | দক্ষতার মাত্রাসহ অ্যাকাউন্টিং সফটওয়্যারের তালিকা দিন। |
-| Mention VAT, TAX, and audit support experience. | VAT, TAX ও অডিট সাপোর্টের অভিজ্ঞতা উল্লেখ করুন। |
-| Highlight accuracy and honesty. | নির্ভুলতা ও সততা তুলে ধরুন। |
+**CV তৈরি করব কোথায়?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে template বেছে এই কাঠামোতেই সাজিয়ে PDF download করুন।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder — visit the live page above to see the guide. / স্ক্রিনশট প্লেসহোল্ডার — গাইডটি দেখতে উপরের লাইভ পেজে যান।
-
-## 🔑 Keywords / কিওয়ার্ড
-
-accountant cv format bangladesh, accountant resume bd, accounts officer cv, অ্যাকাউন্ট্যান্ট সিভি ফরম্যাট, হিসাবরক্ষক সিভি, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, make your CV free on Easy CV BD. / হ্যাঁ, Easy CV BD-তে ফ্রি CV তৈরি করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Where is the full guide? / পুরো গাইড কোথায়? | On the live Easy CV BD blog page above. / উপরের লাইভ Easy CV BD ব্লগ পেজে। |
+*Easy CV BD — accountant CV format, resume ও career tools: [easycvbd.com](https://easycvbd.com/)*
